@@ -1,0 +1,66 @@
+
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f6fb;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:linear-gradient(90deg,#4c1d95,#7c3aed);
+    color:white;
+}
+
+.menu{display:flex;gap:20px}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.unidad{
+    padding:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card-header{
+    background:linear-gradient(90deg,#6d28d9,#9333ea);
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.upload-box{
+    text-align:center;
+    padding:20px;
+    border:2px dashed #c4b5fd;
+    border-radius:10px;
+    background:#faf5ff;
+}
+
+input[type="file"]{
+    margin-top:10px;
+}
